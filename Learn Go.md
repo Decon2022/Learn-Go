@@ -1,26 +1,25 @@
-``
-**Important Packages**
+# Learn Go
 
+## Program Structure
 
-```
-// Tell the GO complier that this is a standalone program 
-package main 
+Every standalone Go program starts with `package main` and a `main` function.
 
-// pulls in the fmt package from the standard library
+```go
+// Tell the Go compiler that this is a standalone program
+package main
+
+// Pull in the fmt package from the standard library
 import "fmt"
 
-// main
+// main is the entry point of the program
 func main() {
 	fmt.Println("Hello World")
 }
 ```
 
-## Declaring Variables in GO 
-[[Variables]]
+## Topics
 
-
-## Constants and Formatting 
-[[Constants and Formatting]]
-
-## Conditional ##
-[[Conditional]]
+- [Declaring Variables in Go](Variables.md)
+- [Constants and Formatting](Constants%20and%20Formatting.md)
+- [Conditionals](Conditional.md)
+- [Functions](Functions.md)

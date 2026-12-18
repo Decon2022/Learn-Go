@@ -1,81 +1,82 @@
+# Variables
 
-# ***Declaring a Variable***
+## Declaring a Variable
 
-- using the var keyword to create a variable 
-```
-var balance int 
+Use the `var` keyword to create a variable.
+
+```go
+var balance int
 
 balance = 200
 ```
 
+## Basic Variable Types
 
+| Type | Description |
+| --- | --- |
+| `int` | A signed integer |
+| `bool` | A boolean value (`true` or `false`) |
+| `string` | A sequence of characters |
+| `float64` | A floating-point number |
+| `byte` | Exactly what it sounds like: 8 bits of data |
 
-## ***Basic Variables***
-
-	int: signed interger
-	bool: boolean value (True or False)
-	string: a sequence of character
-	float64: a floating-point number 
-	byte: exactly what it sounds like: 8 bits of data
-	 
-
-```
+```go
 var health int
 health = 100
 
-var isAwesome bool 
-isAwesome = true 
+var isAwesome bool
+isAwesome = true
 
 var greeting string
-greeting  = "Hello, World"
+greeting = "Hello, World"
 
 var pi float64
 pi = 3.14159
 
-
 var data byte
-data = 0xFF 
+data = 0xFF
 ```
 
+## Short Variable Declaration
 
+The `:=` operator (the "walrus operator") declares a variable and infers its type in one step.
 
-## **Short Variable Declaration**
-
-```
-// old way 
-var balance int 
+```go
+// Old way
+var balance int
 balance = 42
 
-// walrus operator 
+// Walrus operator
 balance := 42
-
 ```
 
+## Comments
 
-## **Comments**
-```
-// This is how I made comment two backslashes 
-
+```go
+// This is how you make a single-line comment: two forward slashes
 
 /*
-This is how we make multi
-line commments
-*/ 
+This is how we make multi-line
+comments
+*/
 ```
 
-## **Type Sizes**
-```
-//Type Casting 
+## Type Casting
+
+Convert a value from one type to another by wrapping it in the target type.
+
+```go
 balance := 44.24
 
-balanceInt := int(balance)
-
+balanceInt := int(balance) // 44 (the decimal part is dropped)
 ```
 
+## Same-Line Declarations
 
-## **Same  Line Declarations**
-
-```
+```go
 dog1, dog2 := "papas", "pepe"
 ```
 
+---
+
+[← Back to Table of Contents](README.md)

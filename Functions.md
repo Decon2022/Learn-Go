@@ -65,4 +65,64 @@ x, _ := getPoint()
 
 ---
 
+## Named Return Values 
+
+Return value may be given names, and if they are, then they are treated the same as if they were new variable defined at the top of the function
+
+```go
+func getCoords() (x, y int){
+// x and y are initialized with zero values
+
+return // automatically return x and y
+}
+```
+is the same 
+
+```go 
+func getCoords() (int, int){
+	var x int 
+	var y int 
+	return x, y
+
+}
+```
+
+---
+
+## Explicit Return
+
+```go 
+func getCoords() (x,y int) {
+	return 
+	// return x, y  this is explicit 
+}
+```
+
+using this explicit pattern we can even overwrite the return values
+
+```go 
+func getCoords() (x, y int ){
+	return 5, 6 // this is explicit, x and y are NOT returned
+}
+```
+
+Otherwise, if we want to return the values defined in the function signature we can just use a naked `return` 
+```go 
+func getCoords() (x, y int) {
+	return // implicitly return x and y 
+}
+```
+
+---
+### Early Return
+
+
+
+
+
+
+
+
+
+---
 [← Back to Table of Contents](README.md)
